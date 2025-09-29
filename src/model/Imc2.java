@@ -32,15 +32,15 @@ public class Imc2 {
 
     }
     public void definirSituacaoDoPaciente() {
-        if (resultadoImc < 18.5) {
+        if (resultadoImc < 18.6) {
             situacaoCorporal = "abaixo do peso";
-        } else if (resultadoImc >= 18.5 && resultadoImc < 24.9) {
+        } else if (resultadoImc >= 18.6 && resultadoImc < 25.0) {
             situacaoCorporal = "peso ideal (parabéns)";
-        } else if (resultadoImc >= 25.0 && resultadoImc < 29.9) {
+        } else if (resultadoImc >= 25.0 && resultadoImc < 30.0) {
             situacaoCorporal = "levemente acima do peso";
-        } else if (resultadoImc >= 30.0 && resultadoImc < 34.9) {
+        } else if (resultadoImc >= 30.0 && resultadoImc < 35.0) {
             situacaoCorporal = "obesidade grau 1";
-        } else if (resultadoImc >= 35.0 && resultadoImc < 39.9) {
+        } else if (resultadoImc >= 35.0 && resultadoImc < 40.0) {
             situacaoCorporal = "obesidade grau 2 (severa)";
         } else {
             situacaoCorporal = "obesidade grau 3 (mórbida)";
